@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maquette · USFFM</title>
+    <meta name="description" content="Digitale maquette van het Ultra Short Film Festival Mechelen. Hover een plek en het verticale scherm springt omhoog." />
+    <link rel="icon" href="../favicon.svg" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,560&family=Outfit:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="maquette.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <a class="brand" href="../" aria-label="Terug naar de festivalwebsite">
+          <img src="logo.png" alt="USFFM" />
+          <span>
+            <p class="kicker">Ultra Short Film Festival</p>
+            <p class="tagline">Niet elk verhaal is verteld.</p>
+          </span>
+        </a>
+        <a class="back" href="../">← Festival</a>
+      </header>
+
+      <div class="layout">
+        <section class="copy">
+          <p class="eyebrow">Creëer · Beleef · Connect</p>
+          <h1>De stad als maquette. De film op de plek zelf.</h1>
+          <p class="lead">Beweeg over een plek. Een verticaal scherm springt omhoog en speelt de ultrakorte film die daar gemaakt is. Acht films van de route — de rest ontdek je met het filmrolletje in de hand.</p>
+          <ol id="route-list" class="route"></ol>
+          <figure class="ticket">
+            <img src="reel.png" alt="Het USFFM-ticket: een filmrolletje met de locaties van de route." />
+            <figcaption>Ticket €14,99 — trek het rolletje open, stempel elke set.</figcaption>
+          </figure>
+        </section>
+
+        <section class="map-col">
+          <div class="stage">
+            <div class="air" aria-hidden="true"></div>
+            <div id="frame" class="frame">
+              <img src="maquette.jpg" alt="Schaalmodel van het historisch centrum van Mechelen, met de Sint-Romboutstoren, de Dijle en de binnenstad." />
+              <svg class="route-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <polyline id="line" fill="none" stroke="#6e1d2a" stroke-width="1.25" stroke-dasharray="1.1 0.9" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity="0.8"></polyline>
+              </svg>
+              <div id="pins"></div>
+            </div>
+            <div id="screen" class="vscreen">
+              <article class="bezel">
+                <div class="sprocket"></div>
+                <div class="still-wrap">
+                  <div class="playbar" aria-hidden="true"><span id="bar"></span></div>
+                  <img id="still" class="still" alt="" />
+                  <div class="scan"></div>
+                  <div class="caption">
+                    <p id="cap-line" class="line"></p>
+                    <p id="cap-title" class="title"></p>
+                    <p id="cap-by" class="by"></p>
+                  </div>
+                </div>
+                <div class="sprocket"></div>
+              </article>
+            </div>
+          </div>
+          <div class="note">
+            <p>Hover of tik een hotspot. Het scherm klapt weer in als je weggaat.</p>
+            <p><strong>Verticaal · max. 120 seconden</strong></p>
+          </div>
+          <ul class="partners">
+            <li class="ink"><img class="h4" src="vaf.png" alt="VAF" /></li>
+            <li><img class="h8" src="lumiere.png" alt="Lumière Mechelen" /></li>
+            <li><img class="h8" src="play.png" alt="Play" /></li>
+            <li class="ink"><img class="h7" src="vikings.jpg" alt="Mobile Vikings" /></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <script src="maquette.js"></script>
+  </body>
+</html>
